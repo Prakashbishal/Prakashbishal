@@ -70,7 +70,6 @@
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Prakashbishal&show_icons=true&theme=react&count_private=true&hide=issues&custom_title=GitHub+Stats" alt="stats" />
   <br/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Prakashbishal&theme=react" alt="streak" />
 </p>
 
 ---
