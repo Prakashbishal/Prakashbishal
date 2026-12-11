@@ -3,7 +3,7 @@
 [Portfolio](https://bishalkumarpandey.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/bishal-pandey-78080230b) · [Résumé (PDF)](https://bishalkumarpandey.vercel.app/bishal-kumar-pandey-resume.pdf) · [Email](mailto:prakashbishal1973@gmail.com) · [Why hire me?](https://bishalkumarpandey.vercel.app/#why-hire-me)
 
 - **MSc Artificial Intelligence, Distinction** · University of Southampton · 2025–2026
-- **B.Tech Information Technology, Gold Medalist** · North-Eastern Hill University · 2020–2024 · CGPA 9.46/10
+- **B.Tech Information Technology, University Gold Medal** · North-Eastern Hill University · 2020–2024 · CGPA 9.44/10
 
 ## About me
 
@@ -55,7 +55,7 @@ I write a [Mathematical Foundations of AI, ML and Computer Vision handbook](http
 
 ## GitHub activity
 
-[Contribution activity](https://github.com/Prakashbishal#contribution-activity) · [Public repositories](https://github.com/Prakashbishal?tab=repositories)
+[Public repositories](https://github.com/Prakashbishal?tab=repositories)
 
 ## Open to full-time opportunities
 
