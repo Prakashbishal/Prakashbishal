@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="304" viewBox="0 0 960 304" role="img" aria-labelledby="title desc">
+  <title id="title">Bishal Kumar Pandey · AI &amp; Machine Learning Engineer</title>
+  <desc id="desc">Research · Engineering · Application. A layered blue signal network represents computer vision, generative AI and ML systems.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1">
+      <stop stop-color="#090f20"/>
+      <stop offset="1" stop-color="#111f3d"/>
+    </linearGradient>
+    <linearGradient id="signal">
+      <stop stop-color="#4a7bff" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#83c4ff"/>
+    </linearGradient>
+    <radialGradient id="field">
+      <stop stop-color="#275dce" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#275dce" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#90acff" opacity=".17"/>
+    </pattern>
+  </defs>
+  <rect x=".5" y=".5" width="959" height="303" rx="21" fill="url(#background)" stroke="#5274ac"/>
+  <ellipse cx="796" cy="145" rx="158" ry="133" fill="url(#field)"/>
+  <rect x="664" y="22" width="270" height="242" fill="url(#grid)"/>
+  <g fill="none" stroke="#87a9ff" stroke-opacity=".25">
+    <path d="M687 91L744 57 803 124 865 77 914 136M687 91L744 131 803 57 865 77 914 176M687 91L744 205 803 124 865 215 914 176M687 151L744 57 803 191 865 147 914 136M687 151L744 205 803 250 865 215 914 136M687 211L744 57 803 57 865 147 914 176M687 211L744 131 803 250 865 147M687 211L744 205 803 191 865 215"/>
+    <path d="M48 241H912"/>
+  </g>
+  <path d="M687 151L744 131 803 124 865 147 914 136" fill="none" stroke="url(#signal)" stroke-width="2.5"/>
+  <g fill="#172b53" stroke="#6796ed" stroke-width="1.5">
+    <circle cx="687" cy="91" r="4"/><circle cx="687" cy="211" r="4"/>
+    <circle cx="744" cy="57" r="5"/><circle cx="744" cy="205" r="5"/>
+    <circle cx="803" cy="57" r="4"/><circle cx="803" cy="191" r="5"/><circle cx="803" cy="250" r="4"/>
+    <circle cx="865" cy="77" r="5"/><circle cx="865" cy="215" r="4"/><circle cx="914" cy="176" r="4"/>
+  </g>
+  <g fill="#a3d3ff" stroke="#548aff" stroke-width="2">
+    <circle cx="687" cy="151" r="4"/><circle cx="744" cy="131" r="5"/>
+    <circle cx="803" cy="124" r="7"/><circle cx="865" cy="147" r="5"/><circle cx="914" cy="136" r="4"/>
+  </g>
+  <rect x="48" y="48" width="44" height="3" rx="1.5" fill="#5d91ff"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="46" y="120" font-weight="700" font-size="57" fill="#f2f6ff">Bishal Kumar Pandey</text>
+    <text x="48" y="165" font-weight="600" font-size="30" fill="#a9ccff">AI &amp; Machine Learning Engineer</text>
+    <text x="48" y="207" font-size="23" fill="#c0cce4">Research · Engineering · Application</text>
+    <text x="48" y="275" font-size="20" fill="#adbfdf">Computer Vision / Generative AI / ML Systems</text>
+  </g>
+</svg>
