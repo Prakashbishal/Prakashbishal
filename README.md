@@ -11,29 +11,44 @@ I’m an AI & Machine Learning Engineer working across machine learning research
 
 ## Featured engineering projects
 
-### [Neonatal MRI Synthesis](https://bishalkumarpandey.vercel.app/work/neonatal-mri)
+### Neonatal MRI Synthesis
 
 For my MSc dissertation, I built a mask-conditioned SPADE cGAN to synthesise paired ADC and Z-ADC images. The dual-head PyTorch generator has 26,313,586 parameters and trains against a conditional PatchGAN discriminator. I used patient-level splits, ran 29,700 GPU training steps through SLURM and compared frozen checkpoints across six evaluation criteria.
 
-### [DREAMSheet AI](https://bishalkumarpandey.vercel.app/work/dreamsheet-ai)
+[Case study](https://bishalkumarpandey.vercel.app/work/neonatal-mri) · Research repository access is restricted.
 
-Integrated 20+ structured LLM workflows with Gemini and OpenRouter, including response validation and fallback handling. Worked on application state persistence and backend integration, and contributed 15+ product enhancements and fixes during beta development.
+### [DREAMSheet AI](https://github.com/Prakashbishal/dreamsheet-ai-mvp)
+
+The public MVP demonstrates the React coaching flow and saves progress in the browser. For the separate, proprietary commercial beta, I integrated 20+ structured LLM workflows with Gemini and OpenRouter, including response validation and fallback handling. I worked on state persistence and backend integration and contributed 15+ product enhancements and fixes.
+
+[Case study](https://bishalkumarpandey.vercel.app/work/dreamsheet-ai) · [Live demo](https://dreamsheet-ai-mvp.vercel.app/) (public MVP)
 
 ### [Hunter.io MCP Integration Server](https://github.com/Prakashbishal/hunter-io-mcp-server)
 
-Built three typed FastMCP tools with Pydantic validation, a shared HTTPX client, protected credential handling and structured error responses. Locked dependencies support reproducible installs. GitHub Actions ran unit, integration and MCP stdio tests with simulated Hunter responses. Each of the four Windows and Ubuntu matrix jobs passed **62 tests** with **99.59% combined statement and branch coverage** across the application modules. [CI verification](https://github.com/Prakashbishal/hunter-io-mcp-server/actions/runs/48683303349)
+Built three typed FastMCP tools with Pydantic validation, a shared HTTPX client, protected credential handling and structured error responses. Locked dependencies support reproducible installs. GitHub Actions ran unit, integration and MCP stdio tests with simulated Hunter responses. Each of the four Windows and Ubuntu matrix jobs passed **62 tests** with **99.59% combined statement and branch coverage** across the application modules.
 
-### [Edge Vision PPE Detection](https://bishalkumarpandey.vercel.app/work/edge-vision)
+[Case study](https://bishalkumarpandey.vercel.app/work/hunter-mcp) · [CI results](https://github.com/Prakashbishal/hunter-io-mcp-server/actions/runs/48683303349)
+
+### Edge Vision PPE Detection
 
 Exported a YOLOv8 model to ONNX and built a native C++ inference pipeline using ONNX Runtime. The modular design separates OpenCV preprocessing from inference and postprocessing.
 
-### [Image Captioning](https://bishalkumarpandey.vercel.app/work/image-captioning)
+[Case study](https://bishalkumarpandey.vercel.app/work/edge-vision) · Implementation has not been publicly released.
+
+### Image Captioning
 
 Built a CNN encoder and Transformer decoder in TensorFlow and Keras. Developed reusable preprocessing, training, checkpointing and evaluation workflows for more than 30,000 image–caption pairs.
 
-**More public work**
+[Case study](https://bishalkumarpandey.vercel.app/work/image-captioning) · Implementation has not been publicly released.
 
-[U-Net pet segmentation](https://github.com/Prakashbishal/Segmentation-UNET) · [Human activity recognition](https://github.com/Prakashbishal/Human-Activity-Recognition-HAR-) · [End-to-end ML experiments](https://github.com/Prakashbishal/End-to-End-ML-Portfolio) · [NumPy neural network](https://github.com/Prakashbishal/MNIST-Handwritten-Digit-Classifier-Pure-NumPy-No-Frameworks-) · [FastAPI model serving](https://github.com/Prakashbishal/Iris-Flower-Predictor-FastAPI)
+## Open-source implementations and experiments
+
+- [End-to-End ML Portfolio](https://github.com/Prakashbishal/End-to-End-ML-Portfolio) — notebooks covering tabular classification and regression, CNN image classification and sequence modelling.
+- [U-Net Pet Segmentation](https://github.com/Prakashbishal/Segmentation-UNET) — PyTorch U-Net with binary-mask preprocessing and separate training and prediction scripts for Oxford-IIIT Pet images.
+- [Human Activity Recognition](https://github.com/Prakashbishal/Human-Activity-Recognition-HAR-) — compares K-means, random forests and convolutional models on SO-Lively accelerometer data.
+- [NumPy Neural Network](https://github.com/Prakashbishal/MNIST-Handwritten-Digit-Classifier-Pure-NumPy-No-Frameworks-) — a handwritten-digit classifier with forward passes and backpropagation implemented in NumPy.
+- [Mathematical Foundations Handbook](https://github.com/Prakashbishal/AI-ML-CV-Mathematical-Foundations-A-Complete-LaTeX-Handbook) — LaTeX notes connecting linear algebra, probability, calculus and optimisation with neural networks and model evaluation.
+- [FastAPI Model Serving](https://github.com/Prakashbishal/Iris-Flower-Predictor-FastAPI) — serves a persisted scikit-learn Iris classifier with validated inputs, class probabilities and a health endpoint.
 
 ## Professional engineering experience
 
@@ -51,7 +66,7 @@ Built a CNN encoder and Transformer decoder in TensorFlow and Keras. Developed r
 
 ## Research and mathematical foundations
 
-I write a [Mathematical Foundations of AI, ML and Computer Vision handbook](https://github.com/Prakashbishal/AI-ML-CV-Mathematical-Foundations-A-Complete-LaTeX-Handbook) in LaTeX. It connects linear algebra, probability, calculus and optimisation with neural networks and model evaluation. In my experimental work, I document data splits, checkpoint selection and failure cases so results can be interpreted in context.
+In my experimental work, I document data splits, checkpoint selection and failure cases so results can be interpreted in context.
 
 ## GitHub activity
 
