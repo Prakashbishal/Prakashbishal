@@ -1,123 +1,66 @@
-<!-- 🎯 Banner -->
-<p align="center">
-  <img src="banner.png" alt="Bishal Pandey Banner" />
-</p>
+# ![Bishal Kumar Pandey — AI & Machine Learning Engineer. Research, engineering and application across computer vision, generative AI and ML systems.](banner.svg)
 
-<h1 align="center">Hi, I'm Bishal Pandey</h1>
-<h3 align="center">MSc Artificial Intelligence • Machine Learning • Computer Vision • ML Systems</h3>
+[Portfolio](https://bishalkumarpandey.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/bishal-pandey-78080230b) · [Résumé (PDF)](https://bishalkumarpandey.vercel.app/bishal-kumar-pandey-resume.pdf) · [Email](mailto:prakashbishal1973@gmail.com) · [Why hire me?](https://bishalkumarpandey.vercel.app/#why-hire-me)
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3000&pause=1000&center=true&vCenter=true&width=600&height=50&lines=MSc+Artificial+Intelligence+%40+University+of+Southampton;Machine+Learning+%7C+Computer+Vision+Engineer;Production-Oriented+ML+%26+API+Development;Flutter+%2B+TFLite+Application+Builder" alt="Typing SVG" />
-</p>
+- **MSc Artificial Intelligence, Distinction** · University of Southampton · 2025–2026
+- **B.Tech Information Technology, Gold Medalist** · North-Eastern Hill University · 2020–2024 · CGPA 9.46/10
 
----
+## About me
 
-## About Me
+I’m an AI & Machine Learning Engineer working across machine learning research, model development, computer vision, generative AI, inference systems and application integration. I combine controlled experiments and model evaluation with practical software engineering. At Find Me Coaches Ltd, I applied that approach to structured LLM workflows and an enquiry classifier with human review.
 
-I am an **MSc Artificial Intelligence student at the University of Southampton (Russell Group)** with a strong focus on **machine learning engineering, computer vision, and production-ready AI systems**.
+## Featured engineering projects
 
-- MSc Artificial Intelligence, University of Southampton (2025–26)  
-- B.Tech Information Technology **Gold Medalist** (Ranked 1st, CGPA 9.4/10), NEHU  
-- Strong interest in **applied ML**, not pure research  
-- Experience building **end-to-end ML pipelines**, APIs, and deployable systems  
-- Actively preparing for **ML / CV / AI Engineer roles** after MSc  
+### [Neonatal MRI Synthesis](https://bishalkumarpandey.vercel.app/work/neonatal-mri)
 
-My work emphasizes **clarity, reproducibility, and real-world constraints** such as limited compute, latency, and clean system design.
+For my MSc dissertation, I built a mask-conditioned SPADE cGAN to synthesise paired ADC and Z-ADC images. The dual-head PyTorch generator has 26,313,586 parameters and trains against a conditional PatchGAN discriminator. I used patient-level splits, ran 29,700 GPU training steps through SLURM and compared frozen checkpoints across six evaluation criteria.
 
----
+### [DREAMSheet AI](https://bishalkumarpandey.vercel.app/work/dreamsheet-ai)
 
-## Core Focus Areas
+Integrated 20+ structured LLM workflows with Gemini and OpenRouter, including response validation and fallback handling. Worked on application state persistence and backend integration, and contributed 15+ product enhancements and fixes during beta development.
 
-- Machine Learning & Deep Learning (classification, regression, CV)
-- Computer Vision (CNNs, image classification, segmentation basics)
-- Production ML APIs (FastAPI, Pydantic, inference pipelines)
-- Model benchmarking, evaluation, and error analysis
-- Edge & mobile ML (TensorFlow Lite, Flutter integration)
-- Clean project documentation and reproducible experiments
+### [Hunter.io MCP Integration Server](https://github.com/Prakashbishal/hunter-io-mcp-server)
 
----
+Built three typed FastMCP tools with Pydantic validation, a shared HTTPX client, protected credential handling and structured error responses. Locked dependencies support reproducible installs. GitHub Actions ran unit, integration and MCP stdio tests with simulated Hunter responses. Each of the four Windows and Ubuntu matrix jobs passed **62 tests** with **99.59% combined statement and branch coverage** across the application modules. [CI verification](https://github.com/Prakashbishal/hunter-io-mcp-server/actions/runs/48683303349)
 
-## Tech Stack
+### [Edge Vision PPE Detection](https://bishalkumarpandey.vercel.app/work/edge-vision)
 
-### Languages & Core
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-004482?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+Exported a YOLOv8 model to ONNX and built a native C++ inference pipeline using ONNX Runtime. The modular design separates OpenCV preprocessing from inference and postprocessing.
 
-### Machine Learning & CV
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+### [Image Captioning](https://bishalkumarpandey.vercel.app/work/image-captioning)
 
-### ML Systems & Backend
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
-![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+Built a CNN encoder and Transformer decoder in TensorFlow and Keras. Developed reusable preprocessing, training, checkpointing and evaluation workflows for more than 30,000 image–caption pairs.
 
-### Mobile & Edge
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![TensorFlow Lite](https://img.shields.io/badge/TensorFlow_Lite-4285F4?style=for-the-badge&logo=tensorflow&logoColor=white)
+**More public work**
 
----
+[U-Net pet segmentation](https://github.com/Prakashbishal/Segmentation-UNET) · [Human activity recognition](https://github.com/Prakashbishal/Human-Activity-Recognition-HAR-) · [End-to-end ML experiments](https://github.com/Prakashbishal/End-to-End-ML-Portfolio) · [NumPy neural network](https://github.com/Prakashbishal/MNIST-Handwritten-Digit-Classifier-Pure-NumPy-No-Frameworks-) · [FastAPI model serving](https://github.com/Prakashbishal/Iris-Flower-Predictor-FastAPI)
 
-## Selected Projects
+## Professional engineering experience
 
-### AI / ML Handbook (LaTeX)
-A continuously evolving **open-source ML handbook** documenting:
-- ML fundamentals with beginner-friendly explanations
-- Regression, classification, metrics, and model tuning
-- Level-based ML projects (Real-ML roadmap inspired)
-- Clear theory → implementation → evaluation flow
+- **Find Me Coaches Ltd · AI Integrator Intern.** Integrated AI features into the coaching beta and served a scikit-learn enquiry classifier through FastAPI for human review. Contributed to the DynamoDB-to-PostgreSQL migration with Entity Framework Core and tested REST endpoints and Supabase-backed persistence.
+- **A to Z Debug · AI & Application Development Intern.** Developed the image-captioning pipeline and compared CNN–LSTM and CNN–Transformer models alongside qualitative error analysis.
 
-### Computer Vision Projects
-- **Cats vs Dogs Classification** using custom CNNs (CPU-only constraints)
-- **CIFAR-10 benchmarking** with CNN architectures
-- Focus on preprocessing, overfitting control, and evaluation clarity
+## Technical expertise
 
-### Production ML APIs
-- **FastAPI-based ML inference services**
-- Clean separation of routes, schemas, services, and models
-- Model persistence, validation, and health checks
-- Docker-ready for deployment
+- **Programming** · Python, C++, SQL, TypeScript
+- **Machine learning** · scikit-learn, preprocessing, feature engineering, classification, regression, model evaluation
+- **Deep learning and vision** · PyTorch, TensorFlow, Keras, CNNs, Transformers, GANs, U-Net, OpenCV, YOLOv8, object detection, segmentation, image captioning, medical imaging
+- **Generative AI and integration** · Gemini, OpenRouter, LLM APIs, prompt orchestration, structured outputs, conditional generative modelling, MCP, FastMCP
+- **Backend and data** · FastAPI, REST APIs, Pydantic, HTTPX, Entity Framework Core, PostgreSQL, Supabase, DynamoDB
+- **Infrastructure and engineering** · Docker, ONNX Runtime, CUDA, HPC, SLURM, Git, GitHub Actions, pytest, CI/CD, debugging, reproducible experiments and deployment workflows
 
-### Edge & Mobile ML
-- **Plant Disease Detection** using CNN + TensorFlow Lite
-- Flutter integration for on-device inference
-- Emphasis on model size, performance, and usability
+## Research and mathematical foundations
 
----
+I write a [Mathematical Foundations of AI, ML and Computer Vision handbook](https://github.com/Prakashbishal/AI-ML-CV-Mathematical-Foundations-A-Complete-LaTeX-Handbook) in LaTeX. It connects linear algebra, probability, calculus and optimisation with neural networks and model evaluation. In my experimental work, I document data splits, checkpoint selection and failure cases so results can be interpreted in context.
 
-## GitHub Stats
+## GitHub activity
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Prakashbishal&show_icons=true&theme=react&count_private=true&hide=issues&custom_title=GitHub+Overview" alt="stats" />
-</p>
+[Contribution activity](https://github.com/Prakashbishal#contribution-activity) · [Public repositories](https://github.com/Prakashbishal?tab=repositories)
 
----
+## Open to full-time opportunities
 
-## What I Am Actively Looking For
+I’m open to engineering roles in AI, machine learning, computer vision, deep learning, generative AI, applied AI, research engineering and ML systems. Recruiters, hiring managers and engineers are welcome to get in touch about relevant roles.
 
-- Machine Learning Engineer / AI Engineer roles  
-- Computer Vision–focused internships or graduate roles  
-- Teams that value **clean ML systems**, not just notebooks  
+## Contact
 
----
-
-## Connect With Me
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/bishal-pandey-78080230b" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:prakashbishal1973@gmail.com">
-    <img src="https://img.shields.io/badge/Email-gmail-red?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://github.com/Prakashbishal">
-    <img src="https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
-
----
-
-<p align="center"><i>Building reliable ML systems, one well-documented project at a time.</i></p>
+[prakashbishal1973@gmail.com](mailto:prakashbishal1973@gmail.com) · [LinkedIn](https://www.linkedin.com/in/bishal-pandey-78080230b)
